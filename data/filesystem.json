@@ -1,0 +1,19 @@
+{
+    "paks": [
+        "assets1_r1674.png",
+        "subway_r9822.png"
+    ],
+    "pak_sizes": {
+        "assets1_r1674.png": 3499452,
+        "subway_r9822.png": 7363510
+    },
+    "preload_paks": [
+        "assets1_r1674.png"
+    ],
+    "map_paks": {
+        "subway": "subway_r9822.png"
+    },
+    "map_hashes": {
+        "subway": "D373C71B"
+    }
+}
